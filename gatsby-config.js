@@ -8,10 +8,10 @@ const previewEnabled =
 
 module.exports = {
   siteMetadata: {
-    title: `The Tattoo Club: Your Destination for Top-Quality Ink in Kochi`,
-    description: `Looking for the best tattoo studio in Kochi? Look no further than The Tattoo Club! Our talented artists specialize in a variety of styles and designs, including custom tattoos tailored to your unique vision. With a commitment to cleanliness and professionalism, we offer a safe and comfortable environment for your tattooing experience. Book your appointment today and join our satisfied community of clients at The Tattoo Club in Kochi!`,
+    title: `Goa Tattoo Studios: Your Destination for Top-Quality Ink in Goa`,
+    description: `Looking for the best tattoo studio in Goa? Look no further than The Goa Tattoo Studio! Our talented artists specialize in a variety of styles and designs, including custom tattoos tailored to your unique vision. With a commitment to cleanliness and professionalism, we offer a safe and comfortable environment for your tattooing experience. Book your appointment today and join our satisfied community of clients at The Goa Tattoo Studios!`,
     author: `perple.in`,
-    siteUrl: `https://tattooclub.netlify.app/`,
+    siteUrl: `https://goatattoostudios.netlify.app/`,
   },
   plugins: [
     {
@@ -49,8 +49,8 @@ module.exports = {
     {
       resolve: `gatsby-plugin-manifest`,
       options: {
-        name: `The Tattoos Club`,
-        short_name: `tattoo-club`,
+        name: `Goa Tattoo Studios`,
+        short_name: `goa-tattoo-studios`,
         start_url: `/`,
         background_color: `#2541B2`,
         // This will impact how browsers show your PWA/website

@@ -7,8 +7,8 @@
     }
 
     .swiper{
-        max-height: 45vh;
-        min-height: 45vh;
+        max-height: 50vh;
+        min-height: 50vh;
         @media(max-width: 1200px){
             max-height: 30vh;
             min-height: 30vh;
@@ -18,8 +18,8 @@
        .image{
         width: 100%;
         object-fit: contain;
-        max-height: 45vh;
-        height: 45vh;
+        max-height: 50vh;
+        height: 50vh;
         @media(max-width: 1200px){
             max-height: 30vh;
             min-height: 30vh;

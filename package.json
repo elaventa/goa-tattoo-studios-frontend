@@ -1,7 +1,7 @@
 {
-  "name": "tattoos-club",
+  "name": "goa-tattoo-studios",
   "private": true,
-  "description": "Tattoos club in kochi",
+  "description": "Goa Tattoo Studios",
   "version": "0.1.0",
   "author": "perple.in",
   "dependencies": {

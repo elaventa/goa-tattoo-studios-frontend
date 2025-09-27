@@ -28,7 +28,7 @@ const HeroNew = () => {
 
   return (
     <section className="section hero">
-      <div className="mainTitle">THE TATTOO CLUB</div>
+      <div className="mainTitle">GOA TATTOO STUDIOS</div>
       <Swiper
         spaceBetween={50}
         slidesPerView={"auto"}

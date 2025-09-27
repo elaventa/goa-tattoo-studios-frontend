@@ -4,7 +4,7 @@ import "./Credits.scss"
 const Credits = () => {
   return (
     <div className='credits'>
-        <h2>THE TATTOO CLUB</h2>
+        <h2>GOA TATTOO STUDIOS</h2>
         <p>&copy; ALL RIGHTS RESERVED</p>
         <div className="social">
             <a target="_blank" href="">INSTAGRAM</a>
